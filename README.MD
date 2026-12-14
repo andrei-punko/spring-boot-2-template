@@ -22,7 +22,7 @@ mvn clean install
 ### Build Docker image with application inside:
 
 ```shell
-docker build --no-cache ./ -t spring-boot-redis-app
+docker build --no-cache ./ -t spring-boot-2-template-app
 ```
 
 ## Start application using a starting script:
